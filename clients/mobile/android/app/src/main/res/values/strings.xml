@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Optional read-only screen structure helper for Freefall when explicitly enabled. Password fields are always excluded and never transmitted.</string>
+</resources>
